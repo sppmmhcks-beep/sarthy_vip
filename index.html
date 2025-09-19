@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sarthy — Investment Readiness Self-Assessment</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+    <div class="form-card">
+
+      <!-- Logo -->
+      <div class="text-center mb-4">
+        <img src="sarthy-logo.png" alt="Sarthy Logo" class="logo mb-3">
+        <h2 class="h5">Startup Investment Readiness Self-Assessment</h2>
+        <p class="text-muted">Fill in to see your readiness score</p>
+      </div>
+
+      <form id="assessmentForm">
+
+        <!-- Text inputs -->
+        <div class="mb-3">
+          <label for="startupName" class="form-label required">Startup Name or URL</label>
+          <input id="startupName" name="startupName" type="text" required>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col">
+            <label for="founderName" class="form-label required">Founder Name</label>
+            <input id="founderName" name="founderName" type="text" required>
+          </div>
+          <div class="col">
+            <label for="email" class="form-label required">Email</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+        </div>
+
+        <div class="row mb-3">
+          <div class="col">
+            <label for="mobile" class="form-label required">Mobile No.</label>
+            <input id="mobile" name="mobile" type="tel" required>
+          </div>
+          <div class="col">
+            <label for="referrer" class="form-label">Referrer (optional)</label>
+            <input id="referrer" name="referrer" type="text">
+          </div>
+        </div>
+
+        <!-- Sliders -->
+        <div class="slider-group">
+          <label for="problemSlider" class="form-label required">How well do you know the problem?</label>
+          <div class="slider-wrapper full-slider">
+            <input id="problemSlider" type="range" min="1" max="10" value="1" class="custom-slider">
+            <div class="tooltip-value">5</div>
+            <div class="slider-labels"><span>1</span><span>10</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="experienceSlider" class="form-label required">Years of collective domain experience?</label>
+          <div class="slider-wrapper full-slider">
+            <input id="experienceSlider" type="range" min="1" max="10" value="1" class="custom-slider">
+            <div class="tooltip-value">5</div>
+            <div class="slider-labels"><span>1</span><span>10</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="startupExpSlider" class="form-label required">Do you have prior Startup Experience?</label>
+          <div class="slider-wrapper short-slider">
+            <input id="startupExpSlider" type="range" min="1" max="5" value="1" class="custom-slider">
+            <div class="tooltip-value">1</div>
+            <div class="slider-labels"><span>1</span><span>5</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="marketSlider" class="form-label required">What is your Market size ($ billion)?</label>
+          <div class="slider-wrapper full-slider">
+            <input id="marketSlider" type="range" min="1" max="10" value="1" class="custom-slider">
+            <div class="tooltip-value">1</div>
+            <div class="slider-labels"><span>1</span><span>10</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="mvpSlider" class="form-label required">Do you have a Minimum Viable Product?</label>
+          <div class="slider-wrapper short-slider">
+            <input id="mvpSlider" type="range" min="1" max="5" value="1" class="custom-slider">
+            <div class="tooltip-value">1</div>
+            <div class="slider-labels"><span>1</span><span>5</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="pocSlider" class="form-label required">How many unique POCs in past 4 months?</label>
+          <div class="slider-wrapper short-slider">
+            <input id="pocSlider" type="range" min="1" max="5" value="1" class="custom-slider">
+            <div class="tooltip-value">1</div>
+            <div class="slider-labels"><span>1</span><span>5</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="differentiationSlider" class="form-label required">How differentiated is your solution vs nearest competitor?</label>
+          <div class="slider-wrapper short-slider">
+            <input id="differentiationSlider" type="range" min="1" max="5" value="1" class="custom-slider">
+            <div class="tooltip-value">1</div>
+            <div class="slider-labels"><span>1</span><span>5</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="customersSlider" class="form-label required">How many paying customers / monthly active users / patents?</label>
+          <div class="slider-wrapper short-slider">
+            <input id="customersSlider" type="range" min="1" max="5" value="1" class="custom-slider">
+            <div class="tooltip-value">1</div>
+            <div class="slider-labels"><span>1</span><span>5</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="pmfSlider" class="form-label required">Do you believe you have Product-Market Fit?</label>
+          <div class="slider-wrapper short-slider">
+            <input id="pmfSlider" type="range" min="1" max="5" value="1" class="custom-slider">
+            <div class="tooltip-value">1</div>
+            <div class="slider-labels"><span>1</span><span>5</span></div>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <label for="runwaySlider" class="form-label required">Runway without external funding (months?)</label>
+          <div class="slider-wrapper short-slider">
+            <input id="runwaySlider" type="range" min="1" max="5" value="1" class="custom-slider">
+            <div class="tooltip-value">1</div>
+            <div class="slider-labels"><span>1</span><span>5</span></div>
+          </div>
+        </div>
+
+        <!-- Upload pitch deck -->
+        <div class="mb-3">
+          <label for="pitchDeck" class="form-label required">Upload your Pitch Deck (PDF or PPT)</label>
+          <input id="pitchDeck" type="file" accept=".pdf,.ppt,.pptx" required>
+        </div>
+
+        <!-- Submit -->
+        <div>
+          <button type="submit" class="btn-submit">Submit</button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script>
+    document.querySelectorAll('.custom-slider').forEach(slider => {
+      const tooltip = slider.parentElement.querySelector('.tooltip-value');
+
+      const updateSlider = () => {
+        const value = slider.value;
+        const min = slider.min;
+        const max = slider.max;
+        const percent = ((value - min) / (max - min)) * 100;
+
+        // Fill track
+        slider.style.background = `linear-gradient(to right, #007bff ${percent}%, #ddd ${percent}%)`;
+
+        // Update tooltip position + value
+        tooltip.textContent = value;
+        tooltip.style.left = `${percent}%`;
+      };
+
+      // Show tooltip when slider is first used
+      slider.addEventListener('input', () => {
+        tooltip.style.display = 'block';
+        updateSlider();
+      });
+
+      // Initialize track fill without tooltip visible
+      updateSlider();
+    });
+  </script>
+</body>
+</html>
